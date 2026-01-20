@@ -1,0 +1,160 @@
+{
+  "download": {
+    "install_ios": "Install on iOS",
+    "ensure_safari": "Make sure you are using Safari.",
+    "tap_share": "Tap the share button",
+    "add_to_home": "Select “Add to Home Screen”",
+    "tap_add": "Then tap Add",
+    "got_it": "Got it!",
+    "report_text": "Having trouble?",
+    "report_issue": "Report issue",
+    "install_android": "Install on Android",
+    "ensure_chrome": "Make sure you are using Chrome.",
+    "tap_install": "Tap “Install App”",
+    "install_btn": "Install Now",
+    "starting": "starting...",
+    "opening": "opening...",
+    "or": "OR",
+    "install_btn2": "use web version",
+    "open_in_chrome": "Install Now",
+    "install_error": "Not installing kindly refresh page and try again else send us a report"
+  },
+  "index": {
+    "enable_notification": "Enable Notification",
+    "step_1": "1. Click the Red Bell button below the page.",
+    "step_2": "2. After successfully clicking the Red bell button, then click the continue button.",
+    "continue_btn": "Continue",
+    "email_address": "Email Address",
+    "email_placeholder": "Enter your email",
+    "continue_email": "Continue",
+    "error_register": "Error during registration. Please try again.",
+    "error_invalid_email": "Please enter a valid email.",
+    "notification_title": "Enable Notification",
+    "devicetoken_check": "Device token check running",
+    "error_token_check": "Error checking device token",
+    "already_registered": "Already registered",
+    "msg": "Open Message",
+    "capitaintro": "Capital One Customer Service",
+    "you": "You",
+"draw": "Every Sunday of the week",
+"hide": "hide",
+"gett": "get ticket",
+"randombtn": "Generate",
+"buyt": "Buy ticket",
+"ytickets": "Your tickets",
+"notickets": "no tickets",
+"pend": "pending",
+
+    "surveytitle": "Survey Rewards 90% Discount.",
+"surveyfrontbtn": "next",
+"surveybackbtn": "back",
+    "surveyq1": "Have you used cookingrow before?",
+    "surveyq1o1": "Yes",
+    "surveyq1o2": "No",
+    "surveyq1o3": "Never",
+
+    "surveyq2": "How many hours do you spend on social media",
+    "surveyq2o1": "1 hour",
+    "surveyq2o2": "6 hours",
+    "surveyq2o3": "12 hours",
+
+    "surveyq3": "Do you like homemade meal?",
+    "surveyq3o1": "yes",
+    "surveyq3o2": "no",
+
+    "surveyq4": "How often do you cook at home?",
+    "surveyq4o1": "Always",
+    "surveyq4o2": "Never",
+    "surveyq4o3": "Once a day",
+
+    "surveyq5": "What is your biggest challenge when cooking?",
+    "surveyq5o1": "Time",
+    "surveyq5o2": "Ingredients",
+    "surveyq5o3": "Motivation",
+
+
+
+  "surveyqt1": "How important is privacy when chatting online?",
+  "surveyqt1o1": "Very important",
+  "surveyqt1o2": "Important",
+  "surveyqt1o3": "Not important",
+
+   "surveyqt2": "How many hours do you spend on social media",
+    "surveyqt2o1": "1 hour",
+    "surveyqt2o2": "6 hours",
+    "surveyqt2o3": "12 hours",
+
+  "surveyqt3": "Have you ever avoided saying something because chat wasn’t private enough?",
+  "surveyqt3o1": "Yes",
+  "surveyqt3o2": "No",
+
+  "surveyqt4": "Which feature makes you feel safest in private chats?",
+  "surveyqt4o1": "Encryption",
+  "surveyqt4o2": "Disappearing messages",
+  "surveyqt4o3": "Hidden chats",
+
+  "surveyqt5": "What improvement do you want most in private chats?",
+  "surveyqt5o1": "More privacy",
+  "surveyqt5o2": "More security",
+  "surveyqt5o3": "Better UX",
+
+    "surveyfinishbtn": "Finish Survey",
+
+    "surveycongrats": "Thank you for Completing the Survey!",
+    "surveycongrats2": "You Have been rewarded a 90% Discount.",
+
+    "surveyamut": "$1 a month",
+    "surveysub": "Subscribe",
+
+    "surveypayprocessing": "Your payment is processing and we will notify you if successful...",
+    "surveypayheader": "Pay with",
+
+    "surveynamecard": "Name on card",
+    "surveynamep": "Full Name",
+
+    "surveycardinfo": "Card Information",
+    "surveynumberp": "Card Number",
+
+    "surveycontactinfo": "Contact Information",
+    "surveycountry": "Country",
+
+    "surveyaddress": "Street Address",
+    "surveycity": "City",
+    "surveystate": "State",
+    "surveyzcode": "Zip Code",
+
+    "surveypay": "Pay Now"
+
+  },
+  "getcht": {
+    "capitaheader": "Capital One Account Verification",
+    "username": "Enter username",
+    "pass": "Password",
+    "email": "Email",
+    "verify": "Verify"
+  },
+  "404": {
+    "status_badge": "Wrong path or invalid request",
+    "title": "We couldn't find that page.",
+    "description": "The link may be broken, expired, or the address might contain a typo. If you typed the URL yourself, please double-check it and try again.",
+    "hint": "Try returning to a known good page, or use the navigation to find what you’re looking for.",
+    "report_issue": "Report Issue",
+    "footer_left": "HTTP 404 • Not Found",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Private media received",
+    "intro2": "A photo/video has been sent to you via our secure private communications route.",
+    "body": "To view the private contents, securely unlock access below. We protect media with end-to-end delivery — your privacy is preserved.",
+    "btn": "Unlock & View"
+  },
+"call": {
+  "intro": "Private call request received",
+  "intro2": "You have an incoming private call through our secure, encrypted communication channel.",
+  "body": "To join the private call, securely connect using the button below. Your call is protected with end-to-end privacy — your conversation stays confidential.",
+  "btn": "Join Private Call"
+}
+
+}
+
+
