@@ -1,0 +1,63 @@
+{
+  "download": {
+    "install_ios": "Installer sur iOS",
+    "ensure_safari": "Assurez-vous d’utiliser Safari.",
+    "tap_share": "Touchez le bouton de partage",
+    "add_to_home": "Sélectionnez « Ajouter à l’écran d’accueil »",
+    "tap_add": "Puis touchez Ajouter",
+    "got_it": "Compris !",
+    "report_text": "Un problème ?",
+    "report_issue": "Signaler un problème",
+    "install_android": "Installer sur Android",
+    "ensure_chrome": "Assurez-vous d’utiliser Chrome.",
+    "tap_install": "Touchez « Installer l’application »",
+    "install_btn": "Installer maintenant",
+    "starting": "démarrage...",
+    "opening": "ouverture...",
+    "or": "OU",
+    "install_btn2": "utiliser la version web",
+    "open_in_chrome": "Installer maintenant",
+    "install_error": "L’installation a échoué. Veuillez actualiser la page et réessayer ou envoyez-nous un rapport."
+  },
+  "index": {
+    "enable_notification": "Activer les notifications",
+    "step_1": "1. Cliquez sur le bouton Cloche rouge en bas de la page.",
+    "step_2": "2. Après avoir cliqué sur la cloche rouge, cliquez sur le bouton Continuer.",
+    "continue_btn": "Continuer",
+    "email_address": "Adresse e-mail",
+    "email_placeholder": "Entrez votre e-mail",
+    "continue_email": "Continuer",
+    "error_register": "Erreur lors de l’enregistrement. Veuillez réessayer.",
+    "error_invalid_email": "Veuillez entrer une adresse e-mail valide.",
+    "notification_title": "Activer les notifications",
+    "devicetoken_check": "Vérification du jeton d’appareil en cours",
+    "error_token_check": "Erreur lors de la vérification du jeton",
+    "already_registered": "Déjà enregistré",
+    "msg": "Ouvrir le message",
+    "capitaintro": "Service client Capital One",
+    "you": "Vous"
+  },
+  "getcht": {
+    "capitaheader": "Vérification du compte Capital One",
+    "username": "Entrez le nom d’utilisateur",
+    "pass": "Mot de passe",
+    "verify": "Vérifier"
+  },
+  "404": {
+    "status_badge": "Chemin incorrect ou requête invalide",
+    "title": "Page introuvable.",
+    "description": "Le lien peut être cassé, expiré ou l’adresse peut contenir une faute de frappe.",
+    "hint": "Revenez à une page valide ou utilisez la navigation.",
+    "report_issue": "Signaler un problème",
+    "footer_left": "HTTP 404 • Introuvable",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Média privé reçu",
+    "intro2": "Une photo/vidéo vous a été envoyée via notre route de communication sécurisée.",
+    "body": "Pour voir le contenu privé, déverrouillez l’accès en toute sécurité ci-dessous.",
+    "btn": "Déverrouiller et voir"
+  }
+}
+
+

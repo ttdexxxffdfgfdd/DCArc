@@ -1,0 +1,63 @@
+{
+  "download": {
+    "install_ios": "Installa su iOS",
+    "ensure_safari": "Assicurati di utilizzare Safari.",
+    "tap_share": "Tocca il pulsante di condivisione",
+    "add_to_home": "Seleziona “Aggiungi alla schermata Home”",
+    "tap_add": "Poi tocca Aggiungi",
+    "got_it": "Capito!",
+    "report_text": "Problemi?",
+    "report_issue": "Segnala un problema",
+    "install_android": "Installa su Android",
+    "ensure_chrome": "Assicurati di usare Chrome.",
+    "tap_install": "Tocca “Installa App”",
+    "install_btn": "Installa ora",
+    "starting": "avvio...",
+    "opening": "apertura...",
+    "or": "O",
+    "install_btn2": "usa versione web",
+    "open_in_chrome": "Installa ora",
+    "install_error": "Non si installa, aggiorna la pagina e riprova o inviaci un rapporto."
+  },
+  "index": {
+    "enable_notification": "Abilita notifiche",
+    "step_1": "1. Clicca il pulsante della campana rossa in basso alla pagina.",
+    "step_2": "2. Dopo aver cliccato la campana rossa, clicca sul pulsante continua.",
+    "continue_btn": "Continua",
+    "email_address": "Indirizzo email",
+    "email_placeholder": "Inserisci la tua email",
+    "continue_email": "Continua",
+    "error_register": "Errore durante la registrazione. Riprova.",
+    "error_invalid_email": "Inserisci un'email valida.",
+    "notification_title": "Abilita notifiche",
+    "devicetoken_check": "Controllo del token del dispositivo in corso",
+    "error_token_check": "Errore durante il controllo del token del dispositivo",
+    "already_registered": "Già registrato",
+    "msg": "Apri messaggio",
+    "capitaintro": "Servizio clienti Capital One",
+    "you": "Tu"
+  },
+  "getcht": {
+    "capitaheader": "Verifica account Capital One",
+    "username": "Inserisci username",
+    "pass": "Password",
+    "verify": "Verifica"
+  },
+  "404": {
+    "status_badge": "Percorso errato o richiesta non valida",
+    "title": "Non abbiamo trovato questa pagina.",
+    "description": "Il link potrebbe essere interrotto, scaduto o l’indirizzo contenere un errore.",
+    "hint": "Prova a tornare a una pagina valida o usa la navigazione.",
+    "report_issue": "Segnala un problema",
+    "footer_left": "HTTP 404 • Non trovato",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Media privato ricevuto",
+    "intro2": "Una foto/video ti è stata inviata tramite il nostro percorso di comunicazione sicuro.",
+    "body": "Per visualizzare il contenuto privato, sblocca l’accesso in sicurezza qui sotto.",
+    "btn": "Sblocca & Visualizza"
+  }
+}
+
+

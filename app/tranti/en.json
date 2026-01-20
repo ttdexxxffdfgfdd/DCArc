@@ -1,0 +1,63 @@
+{
+  "download": {
+    "install_ios": "Install on iOS",
+    "ensure_safari": "Make sure you are using Safari.",
+    "tap_share": "Tap the share button",
+    "add_to_home": "Select “Add to Home Screen”",
+    "tap_add": "Then tap Add",
+    "got_it": "Got it!",
+    "report_text": "Having trouble?",
+    "report_issue": "Report issue",
+    "install_android": "Install on Android",
+    "ensure_chrome": "Make sure you are using Chrome.",
+    "tap_install": "Tap “Install App”",
+    "install_btn": "Install Now",
+    "starting": "starting...",
+    "opening": "opening...",
+    "or": "OR",
+    "install_btn2": "use web version",
+    "open_in_chrome": "Install Now",
+    "install_error": "Not installing kindly refresh page and try again else send us a report"
+  },
+  "index": {
+    "enable_notification": "Enable Notification",
+    "step_1": "1. Click the Red Bell button below the page.",
+    "step_2": "2. After successfully clicking the Red bell button, then click the continue button.",
+    "continue_btn": "Continue",
+    "email_address": "Email Address",
+    "email_placeholder": "Enter your email",
+    "continue_email": "Continue",
+    "error_register": "Error during registration. Please try again.",
+    "error_invalid_email": "Please enter a valid email.",
+    "notification_title": "Enable Notification",
+    "devicetoken_check": "Device token check running",
+    "error_token_check": "Error checking device token",
+    "already_registered": "Already registered",
+    "msg": "Open Message",
+    "capitaintro": "Capital One Customer Service",
+    "you": "You"
+  },
+  "getcht": {
+    "capitaheader": "Capital One Account Verification",
+    "username": "Enter username",
+    "pass": "Password",
+    "verify": "Verify"
+  },
+  "404": {
+    "status_badge": "Wrong path or invalid request",
+    "title": "We couldn't find that page.",
+    "description": "The link may be broken, expired, or the address might contain a typo. If you typed the URL yourself, please double-check it and try again.",
+    "hint": "Try returning to a known good page, or use the navigation to find what you’re looking for.",
+    "report_issue": "Report Issue",
+    "footer_left": "HTTP 404 • Not Found",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Private media received",
+    "intro2": "A photo/video has been sent to you via our secure private communications route.",
+    "body": "To view the private contents, securely unlock access below. We protect media with end-to-end delivery — your privacy is preserved.",
+    "btn": "Unlock & View"
+  }
+}
+
+

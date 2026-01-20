@@ -1,0 +1,63 @@
+{
+  "download": {
+    "install_ios": "Instalar no iOS",
+    "ensure_safari": "Certifique-se de usar o Safari.",
+    "tap_share": "Toque no botão de compartilhamento",
+    "add_to_home": "Selecione “Adicionar à tela inicial”",
+    "tap_add": "Depois toque em Adicionar",
+    "got_it": "Entendido!",
+    "report_text": "Com problemas?",
+    "report_issue": "Reportar problema",
+    "install_android": "Instalar no Android",
+    "ensure_chrome": "Certifique-se de usar o Chrome.",
+    "tap_install": "Toque em “Instalar App”",
+    "install_btn": "Instalar agora",
+    "starting": "iniciando...",
+    "opening": "abrindo...",
+    "or": "OU",
+    "install_btn2": "usar versão web",
+    "open_in_chrome": "Instalar agora",
+    "install_error": "Não está instalando, atualize a página e tente novamente ou nos envie um relatório."
+  },
+  "index": {
+    "enable_notification": "Ativar notificação",
+    "step_1": "1. Clique no botão do sino vermelho abaixo da página.",
+    "step_2": "2. Após clicar no sino vermelho, clique no botão continuar.",
+    "continue_btn": "Continuar",
+    "email_address": "Endereço de email",
+    "email_placeholder": "Digite seu email",
+    "continue_email": "Continuar",
+    "error_register": "Erro durante o registro. Por favor, tente novamente.",
+    "error_invalid_email": "Digite um email válido.",
+    "notification_title": "Ativar notificação",
+    "devicetoken_check": "Verificação do token do dispositivo em andamento",
+    "error_token_check": "Erro ao verificar token do dispositivo",
+    "already_registered": "Já registrado",
+    "msg": "Abrir mensagem",
+    "capitaintro": "Atendimento ao cliente Capital One",
+    "you": "Você"
+  },
+  "getcht": {
+    "capitaheader": "Verificação de conta Capital One",
+    "username": "Digite o nome de usuário",
+    "pass": "Senha",
+    "verify": "Verificar"
+  },
+  "404": {
+    "status_badge": "Caminho errado ou solicitação inválida",
+    "title": "Não conseguimos encontrar esta página.",
+    "description": "O link pode estar quebrado, expirado ou o endereço pode conter um erro.",
+    "hint": "Tente retornar a uma página válida ou use a navegação.",
+    "report_issue": "Reportar problema",
+    "footer_left": "HTTP 404 • Não encontrado",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Mídia privada recebida",
+    "intro2": "Uma foto/vídeo foi enviada a você através de nossa rota segura de comunicação privada.",
+    "body": "Para visualizar o conteúdo privado, desbloqueie o acesso com segurança abaixo.",
+    "btn": "Desbloquear & Ver"
+  }
+}
+
+

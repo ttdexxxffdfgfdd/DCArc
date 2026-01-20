@@ -1,0 +1,63 @@
+{
+  "download": {
+    "install_ios": "Auf iOS installieren",
+    "ensure_safari": "Stellen Sie sicher, dass Sie Safari verwenden.",
+    "tap_share": "Tippen Sie auf die Teilen-Schaltfläche",
+    "add_to_home": "Wählen Sie „Zum Home-Bildschirm hinzufügen“",
+    "tap_add": "Dann auf Hinzufügen tippen",
+    "got_it": "Verstanden!",
+    "report_text": "Probleme?",
+    "report_issue": "Problem melden",
+    "install_android": "Auf Android installieren",
+    "ensure_chrome": "Stellen Sie sicher, dass Sie Chrome verwenden.",
+    "tap_install": "Tippen Sie auf „App installieren“",
+    "install_btn": "Jetzt installieren",
+    "starting": "startet...",
+    "opening": "öffnet...",
+    "or": "ODER",
+    "install_btn2": "Web-Version verwenden",
+    "open_in_chrome": "Jetzt installieren",
+    "install_error": "Installation fehlgeschlagen. Seite aktualisieren und erneut versuchen oder uns melden."
+  },
+  "index": {
+    "enable_notification": "Benachrichtigungen aktivieren",
+    "step_1": "1. Klicken Sie auf die rote Glocken-Schaltfläche unten auf der Seite.",
+    "step_2": "2. Nach dem Klicken auf die rote Glocke klicken Sie auf Weiter.",
+    "continue_btn": "Weiter",
+    "email_address": "E-Mail-Adresse",
+    "email_placeholder": "Geben Sie Ihre E-Mail ein",
+    "continue_email": "Weiter",
+    "error_register": "Fehler bei der Registrierung. Bitte erneut versuchen.",
+    "error_invalid_email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "notification_title": "Benachrichtigungen aktivieren",
+    "devicetoken_check": "Gerätetoken wird überprüft",
+    "error_token_check": "Fehler beim Überprüfen des Gerätetokens",
+    "already_registered": "Bereits registriert",
+    "msg": "Nachricht öffnen",
+    "capitaintro": "Capital One Kundendienst",
+    "you": "Sie"
+  },
+  "getcht": {
+    "capitaheader": "Capital One Kontoverifizierung",
+    "username": "Benutzername eingeben",
+    "pass": "Passwort",
+    "verify": "Überprüfen"
+  },
+  "404": {
+    "status_badge": "Falscher Pfad oder ungültige Anfrage",
+    "title": "Seite konnte nicht gefunden werden.",
+    "description": "Der Link könnte ungültig, abgelaufen oder die Adresse falsch sein.",
+    "hint": "Versuchen Sie, zu einer bekannten Seite zurückzukehren oder verwenden Sie die Navigation.",
+    "report_issue": "Problem melden",
+    "footer_left": "HTTP 404 • Nicht gefunden",
+    "footer_right": "© 2025 Chatapp"
+  },
+  "media": {
+    "intro": "Private Medien erhalten",
+    "intro2": "Ein Foto/Video wurde Ihnen über unseren sicheren Kommunikationsweg gesendet.",
+    "body": "Um den privaten Inhalt zu sehen, entsperren Sie den Zugriff unten sicher.",
+    "btn": "Entsperren & ansehen"
+  }
+}
+
+

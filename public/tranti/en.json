@@ -35,102 +35,12 @@
     "already_registered": "Already registered",
     "msg": "Open Message",
     "capitaintro": "Capital One Customer Service",
-    "you": "You",
-"draw": "Every Sunday of the week",
-"hide": "hide",
-"gett": "get ticket",
-"randombtn": "Generate",
-"buyt": "Buy ticket",
-"ytickets": "Your tickets",
-"notickets": "no tickets",
-"pend": "pending",
-
-    "surveytitle": "Survey Rewards 90% Discount.",
-"surveyfrontbtn": "next",
-"surveybackbtn": "back",
-    "surveyq1": "Have you used cookingrow before?",
-    "surveyq1o1": "Yes",
-    "surveyq1o2": "No",
-    "surveyq1o3": "Never",
-
-    "surveyq2": "How many hours do you spend on social media",
-    "surveyq2o1": "1 hour",
-    "surveyq2o2": "6 hours",
-    "surveyq2o3": "12 hours",
-
-    "surveyq3": "Do you like homemade meal?",
-    "surveyq3o1": "yes",
-    "surveyq3o2": "no",
-
-    "surveyq4": "How often do you cook at home?",
-    "surveyq4o1": "Always",
-    "surveyq4o2": "Never",
-    "surveyq4o3": "Once a day",
-
-    "surveyq5": "What is your biggest challenge when cooking?",
-    "surveyq5o1": "Time",
-    "surveyq5o2": "Ingredients",
-    "surveyq5o3": "Motivation",
-
-
-
-  "surveyqt1": "How important is privacy when chatting online?",
-  "surveyqt1o1": "Very important",
-  "surveyqt1o2": "Important",
-  "surveyqt1o3": "Not important",
-
-   "surveyqt2": "How many hours do you spend on social media",
-    "surveyqt2o1": "1 hour",
-    "surveyqt2o2": "6 hours",
-    "surveyqt2o3": "12 hours",
-
-  "surveyqt3": "Have you ever avoided saying something because chat wasn’t private enough?",
-  "surveyqt3o1": "Yes",
-  "surveyqt3o2": "No",
-
-  "surveyqt4": "Which feature makes you feel safest in private chats?",
-  "surveyqt4o1": "Encryption",
-  "surveyqt4o2": "Disappearing messages",
-  "surveyqt4o3": "Hidden chats",
-
-  "surveyqt5": "What improvement do you want most in private chats?",
-  "surveyqt5o1": "More privacy",
-  "surveyqt5o2": "More security",
-  "surveyqt5o3": "Better UX",
-
-    "surveyfinishbtn": "Finish Survey",
-
-    "surveycongrats": "Thank you for Completing the Survey!",
-    "surveycongrats2": "You Have been rewarded a 90% Discount.",
-
-    "surveyamut": "$1 a month",
-    "surveysub": "Subscribe",
-
-    "surveypayprocessing": "Your payment is processing and we will notify you if successful...",
-    "surveypayheader": "Pay with",
-
-    "surveynamecard": "Name on card",
-    "surveynamep": "Full Name",
-
-    "surveycardinfo": "Card Information",
-    "surveynumberp": "Card Number",
-
-    "surveycontactinfo": "Contact Information",
-    "surveycountry": "Country",
-
-    "surveyaddress": "Street Address",
-    "surveycity": "City",
-    "surveystate": "State",
-    "surveyzcode": "Zip Code",
-
-    "surveypay": "Pay Now"
-
+    "you": "You"
   },
   "getcht": {
     "capitaheader": "Capital One Account Verification",
     "username": "Enter username",
     "pass": "Password",
-    "email": "Email",
     "verify": "Verify"
   },
   "404": {
